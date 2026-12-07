@@ -137,6 +137,7 @@ jobs:
           name: framework-control-windows
           path: native/dist/*
           if-no-files-found: error
+          retention-days: 7
 
   release:
     needs: [version, test, build-windows]
